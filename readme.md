@@ -3,6 +3,10 @@
 - pytesseract
 
 # Changelog
+## 0.3.0 (2026-03-18)
+### Features
+- Automate module screenshot (minus scrolling)
+
 ## 0.2.1 (2026-03-18)
 ### Features
 - Add initial screenshot saving functionality for modules
